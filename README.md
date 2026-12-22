@@ -24,6 +24,10 @@ The checks are run from each problem repository, which lists its commands.
 
 ## Credits
 
-The work was done with Claude and Codex assistance. Finite tests and AI reviews are not formal verification, external review or a proof of priority. No new licence is assigned to supplied manuscripts or third-party material.
+The work was done with Claude and Codex assistance. Finite tests and AI reviews are not formal verification, external review or a proof of priority.
+
+## Licence
+
+Our own programs are under the [MIT licence](LICENSE). Manuscripts and third-party material are not covered by it.
 
 Working log: [docs/LOG.md](docs/LOG.md).
